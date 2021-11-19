@@ -1,4 +1,3 @@
-# Clicker
 **NOTE:** This is a very ad hoc project with many weird and wonky solutions. Take it for what it is and don't hesitate to modify any code in it. 
 
 The clicker app is located under [clicker](https://github.com/datasektionen/ddagen/tree/develop/clicker) in the root folder and can be accessed via [ddagen.se/clicker](https://ddagen.se/clicker).
