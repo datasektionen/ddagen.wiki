@@ -19,5 +19,7 @@ The job of the front-end is to display and update the count. When the increase o
 8. Same as above but decreases.
 
 ## Web server
+In short, when using this during d-dagen 2021 I set up a Spring server that hosted the server at home that all the clients connected to. However, this was, and still is, a bad solution on many levels. A more ideal setup would be that the clicker is hosted on one of Datasektionens servers, but due to time constraints and some other factors this wasn't really an option. So to make this work there are two solutions, 1. Host it on your own local machine (definitely not recommended) or 2. host it on Datasektionens. If you decide to host it on your own you can either contact me at (psoderlu@kth.se)[mailto:psoderlu@kth.se] for more info or create your own server. If you're smart you talk do (Systemansvarig)[mailto:d-sys@d.kth.se] and ask him/her for help on how to host it. This route would mean you have to figure out how to build the server again.
 
 # TO-DO:
+The long term goal for the clicker app is to develop it to the point where it can be used by multiple groups simultaneously and make it it's own system that everyone in Datasektionen can use. Short term the things that needs to be done is set up a real server for the API and implement the ability to set a custom count and IP.
