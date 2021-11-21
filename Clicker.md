@@ -7,7 +7,7 @@ The primary use case of the clicker is to count the number of visitors at attend
 The job of the front-end is to display and update the count. When the increase or decrease button is pressed a HTTPS PUT request is sent to the server to increase or decrease the count. It then fetches the new value from the server and displays it. The front-end is written in react and is pretty simple so it shouldn't be an issue if you haven't used react previously. When you've done your changes to the app you need to update the version on the ddagen.se/clicker. To do this run `./build.sh` (run `chmod 744 build.sh` if it you get `premission denied`). The reason one needs to run the build script is that [`app.py`](https://github.com/datasektionen/ddagen/tree/develop/app.py) redirects to [`static/clicker`](https://github.com/datasektionen/ddagen/tree/develop/static/clicker) and not to [`clicker`](https://github.com/datasektionen/ddagen/tree/develop/clicker). It is surely possible to make `app.py` return the files in `clicker`, but I couldn't be bothered to figure it out since the current solution works fine.
 
 ## Documentation of UI
-![image of site annotated](https://github.com/datasektionen/ddagen/blob/develop/clicker/images/clicker-annotated.png)
+[[images/clicker-annotated.png | image of site annotated]]
 
 1. This is where the count shows up. It's updated automatically when `count` is updated in [`Clicker.tsx`](https://github.com/datasektionen/ddagen//blob/develop/clicker/src/component/Clicker.tsx). 
 2. Is the settings icon that toggles weather to show items 3-6.
