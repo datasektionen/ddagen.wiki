@@ -1,5 +1,3 @@
-General Guidelines
-
 **NOTE:** I wrote down these guidelines since the repo was a mess previously with very little 
 structure. Nothing of the following is set in stone! Feel free to change anything nonsensical or 
 make exceptions.
