@@ -26,9 +26,9 @@ How is the data generated? I suggest, ask the Sales group for the excel file wit
 
 Now, a new map has to be uploaded in [https://github.com/datasektionen/ddagen/tree/develop/map/src/assets](/map/src/assets) This is an svg-file which contains all the ID's, so that they can be connected to the corresponding "position" in companies.js. Have a look at the source code for last year's svg, and I suggest to start from that one when making a new map. If you want to use an open source program for this, Inkscape can be used.
 
-During development, use `yarn build` in /map. When you're done, the app must be built. This process is unfortunately not automated, and it could definitely be a project in the future to fix this.
+During development, use `yarn start` in /map. Changes you make will automatically be visible.
 
-To build, run `yarn build` in /map. Then, copy all the files in /map/build to /static/map. To test the build, go to the root folder and run `flask start`, and go to localhost/map.
+When you're done, the app must be built. This process is unfortunately not automated, and it could definitely be a project in the future to fix this. To build, run `yarn build` in /map. Then, copy all the files in /map/build to /static/map. To test the build, go to the root folder and run `flask start`, and go to localhost/map in your browser.
 
 ## History
 * The map was originally written for D-Dagen 2019.
