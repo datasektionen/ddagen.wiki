@@ -2,6 +2,8 @@ I'm sure there's something to be said here about how [ddagen.se](https://ddagen.
 Datasektionens style guidelines and whatever, however, I feel that d-dagen is it's own thing and doesn't
 need to adhere to all the guidelines. If you feel differently, feel free to change it!
 
+Currently the framework UIkit is used for styling the page, see [https://getuikit.com/](https://getuikit.com/).
+
 # Colors
 | Color             | Code                  | Usecase                                   |
 | ----------------- | --------------------- | ----------------------------------------- |
