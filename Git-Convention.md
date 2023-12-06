@@ -1,74 +1,70 @@
 ## General 
 
-!!Note, this page is currently being edited and thus information might be unfinished or unclear!!
+!! Note, this page is currently being edited and thus information might be unfinished or unclear !!
 
-The following are conventions to follow for this GitHub repository. This includes naming and workflow conventions to make the project organized and easy to navigate. See examples at the end of each section if explainations are unclear.
+The following are conventions to follow for this GitHub repository. 
+This includes naming and workflow conventions to make the project organized and easy to navigate. See examples at the end of each section if explainations are unclear.
 
 <br>
 
-## Issues
-
-### Conventions
-
+### General conventions for Commits, Issues & Pull requests
 - Uppercase first letter
 - All other letters lowercase
 - Word separation by spaces
 - Present tense
 - Imperative mood
+
+Examples:
+> Correct: Add stuff <br>
+> Incorrect: adding some stuff <br>
+
+### Naming of Branches
+- All lowercase letters
+- Word separation by hyphen *(``` - ```)*
+- Part 1: Purpose
+- Part 2: Specific area
+
+Purposes and categorized into the following:
+<!---->
+hotfix | for quickly fixing critical issues,usually with a temporary solution
+-- | --
+bugfix | for fixing a bug
+feature | for adding, removing or modifying a feature
+test | for experimenting something which is not an issue
+wip | for a work in progress
+<!---->
+
+A branch can thus be named as follows,
+> hotfix/broken-navbar <br>
+> feature/map <br>
+
+## More details on specific areas
+
+## Issues
+When creating issues do the following,
+
 - Assign person
 - Attach type label *( ```enhancement```, ```documentation```, ```bug```... )*
 
 <br>
 
-### Examples
-
-> Correct: Fix some stuff<br><br>
-> Wrong: fix some stuff<br>
-> Wrong: Fix Some Stuff<br>
-> Wrong: FixSomeStuff<br>
-> Wrong: Fixed some stuff<br>
-> Wrong: Do some fixes to some stuff<br>
-
-<br>
-
 ## Commits
+When doing comits the following principles are to be followed.
 
-### Conventions
-
-- Uppercase first letter
-- All other letters lowercase
-- Word separation by spaces
-- Present tense
-- Imperative mood
 - Commits to *own branch* are always okay
-- Commits to ```main``` must be working 
+- Commits to ```main``` should contain working features
 
-<br>
-
-### Examples
-
-> Correct: Add some stuff<br><br>
-> Wrong: add some stuff<br>
-> Wrong: Add Some Stuff<br>
-> Wrong: AddSomeStuff<br>
-> Wrong: Added some stuff<br>
-> Wrong: This commit adds some stuff<br>
+A good practice is to use of the keywords like, **Add**, **Fix**, **Remove**
+At the begining of commits to indicate the primary purpose of the commit.
 
 <br>
 
 ## Branches
+Think of the following when using branches
 
-### Conventions
-
-- All lowercase letters
-- Word separation by hyphen *(``` - ```)*
-- Part 1: Purpose
-- Part 2: Specific area
 - ```main``` is the branch for the lastest working internal build, merges to ```main``` trigger a Github Action which pushes to dev.ddagen.se
 - ```production``` is the branch for the latest working production release, merges to ```production``` trigger a Github Action which pushes to ddagen.se
 
-### Examples
-*to come...*
 
 <br>
 
