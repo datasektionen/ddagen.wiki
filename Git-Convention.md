@@ -54,7 +54,7 @@ When doing comits the following principles are to be followed.
 - Commits to *own branch* are always okay
 - Commits to ```main``` should contain working features
 
-A good practice is to use of the keywords like, **Add**, **Fix**, **Remove**
+A good practice is to use of the keywords like, **Add**, **Fix**, **Remove**, **Edit**
 At the begining of commits to indicate the primary purpose of the commit.
 
 <br>
