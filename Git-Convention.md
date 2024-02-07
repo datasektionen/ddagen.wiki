@@ -1,6 +1,6 @@
 ## General 
 
-!! Note, this page is currently being edited and thus information might be unfinished or unclear !!
+!! Note, update this page if needed !!
 
 The following are conventions to follow for this GitHub repository. 
 This includes naming and workflow conventions to make the project organized and easy to navigate. See examples at the end of each section if explainations are unclear.
@@ -71,5 +71,5 @@ Think of the following when using branches
 ## Pull requests
 
 All merges to ```production``` *must* be done through pull requests from ```main```
-Upon a pull to production the following steps must be taken... (to come)
+
 
