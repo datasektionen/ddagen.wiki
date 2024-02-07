@@ -16,3 +16,6 @@ Currently the framework UIkit is used for styling the page, see [https://getuiki
 | --------- | ----------------------------------------------------------- | --------------------------------------- |
 | Lato      | https://fonts.google.com/specimen/Lato?query=lato           | used for most things on the page        |
 | Comfortaa | https://fonts.google.com/specimen/Comfortaa?query=comfortaa | the font the d-dagen logo is written in |
+
+# Text Contrast
+If increased contrast between text and the background is needed, utilize the `drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]` inside the `className`
