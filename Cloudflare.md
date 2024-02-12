@@ -10,11 +10,11 @@ To access the cloudfare kindly ask your "system-asnvarig" to give you access. If
 
 3: Go to Websites
 
-## Adding new DNS routes
+## Adding new URL forwards
 
-1: Go to DNS for ddagen.se domain
+1: Go to ddagen.se domain
 
-2: Do Magic
+2: [Do This Magic](https://developers.cloudflare.com/rules/page-rules/how-to/url-forwarding/)
 
-We currently have a alternative url for the signup page called `ddagen.se/signup` as of 2024, (update this if it changes, plz)
+We currently have a alternative url for the signup page called `ddagen.se/signup` as of 2024, it fowrards to `ddagen.se/en/företagsanmälan` (update this if it changes, plz)
 
