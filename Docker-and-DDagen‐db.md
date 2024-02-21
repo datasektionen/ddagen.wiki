@@ -1,0 +1,1 @@
+To access the commandline of the local container you can ssh into it using ``docker exec -it --user root ddagen-db /bin/bash``
