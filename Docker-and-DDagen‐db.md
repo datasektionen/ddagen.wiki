@@ -21,8 +21,8 @@ docker run --name ddagen-db -p 5432:5432 \
     -e POSTGRES_PASSWORD=ddagen \
     -e POSTGRES_DB=ddagen \
     -e POSTGRES_USER=ddagen \
-    -v ./persistence:/var/lib/postgresql/data \
-    -v ./<dumpfile.sql>:/mnt/ \
+    -v <path to persistence folder>:/var/lib/postgresql/data \
+    -v <path to dumpfile.sql>:/mnt/ \
     postgres
 ```
 
