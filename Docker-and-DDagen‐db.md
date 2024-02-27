@@ -71,7 +71,7 @@ docker run -p 80:80 \
     -d dpage/pgadmin4
 ```
 
-To then access the container goto [http://localhost/80](http://localhost/80)
+To then access the container goto [http://localhost:80](http://localhost:80)
 
 Now we need to add the **ddagen-db** server to out admin page, 
 First under the *object explorer* on the left rightklick *server* and the klick register and choose server, now you get a window where you need to fill in some forms, under the first tab *General* just pick a suitable name, then goto the Connection tab. Here the fill in the following:
