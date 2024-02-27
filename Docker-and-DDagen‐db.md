@@ -35,7 +35,7 @@ To access the commandline of the local container you can ssh into it using ``doc
 
 ## Alternative
 
-*Note that this was done on windows*
+*Note that this was done on windows running docker desktop*
 
 If the method above doesn´t work for some reason test the following instead:
 
