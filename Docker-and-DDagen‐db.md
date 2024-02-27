@@ -52,12 +52,13 @@ docker run --name ddagen-db -p 5432:5432 \
     -v /absolute/path/to/folder:/docker-entrypoint-initdb.d \
     postgres
 ```
-
-If you want to access the database from the commandline run the following two commands in order
+Note: If you want to access the database from the commandline run the following two commands in order
 ```
 docker exec -it ddagen-db bash
 psql -U ddagen ddagen
 ```
+
+To then setup pgAdmin as opposed to using the commandline from the code above, to the following
 
 Install pgAdmin as a docker container run
 ```
