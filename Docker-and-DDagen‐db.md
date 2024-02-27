@@ -33,11 +33,15 @@ After starting the container, this command can be used to import the data into t
 
 To access the commandline of the local container you can ssh into it using ``docker exec -it --user root ddagen-db /bin/bash``
 
-## Alternative
+## Alternative - Docker all the way
 
+If you want to utilize docker completley to manage the local instance of the database you can use the following steps.
+
+Two key notes before we start
 *Note that this was done on windows running docker desktop*
+Note: Worth mentioning is that the version of the database might be outdated or out of sync with what the front-end expects and such there might be version errors or other issues with the database responding with NOT FOUND. 
 
-If the method above doesn´t work for some reason test the following instead:
+First start by
 
 Create and Mount the postgres database using 
 ```
@@ -49,15 +53,34 @@ docker run --name ddagen-db -p 5432:5432 \
     postgres
 ```
 
-To access the container
+If you want to access the database from the commandline run the following two commands in order
 ```
 docker exec -it ddagen-db bash
-
-```
-
-To login to the database
-```
 psql -U ddagen ddagen
 ```
 
-Note: Worth mentioning is that the version of the database might be outdated or out of sync with what the front-end expects and such there might be version errors or other issues with the database responding with NOT FOUND. 
+Install pgAdmin as a docker container run
+```
+docker pull dpage/pgadmin4
+```
+Then to spin up the containter do
+```
+docker run -p 80:80 \
+    -e 'PGADMIN_DEFAULT_EMAIL=user@domain.com' \
+    -e 'PGADMIN_DEFAULT_PASSWORD=SuperSecret' \
+    -d dpage/pgadmin4
+```
+
+To then access the container goto `http://localhost/80`
+
+Now we need to add the **ddagen-db** server to out admin page, 
+First under the *object explorer* on the left rightklick *server* and the klick register and choose server, now you get a window where you need to fill in some forms, under the first tab *General* just pick a suitable name, then goto the Connection tab. Here the fill in the following:
+```
+Host name/address: host.docker.internal //this is because we are accessing a docker container from another docker container, for unix this might be just localhost, not sure.
+port: 5432 //should be by default
+Maintenance database: ddagen
+Username: ddagen
+Password: ddagen
+```
+Leave everything else as is, press save. You should now be able to the pgAdmin page for the ddagen database running from you local container. If it doesn´t work ensure that the port your trying to access is the same as the ddagen-db is mounted to. If you still get stuck ask your fellow GPT AI for help, prefarably using the two `docker run` commands as reference
+
