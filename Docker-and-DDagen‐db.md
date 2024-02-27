@@ -37,9 +37,11 @@ To access the commandline of the local container you can ssh into it using ``doc
 
 If you want to utilize docker completley to manage the local instance of the database you can use the following steps.
 
-Two key notes before we start
-*Note that this was done on windows running docker desktop*
-Note: Worth mentioning is that the version of the database might be outdated or out of sync with what the front-end expects and such there might be version errors or other issues with the database responding with NOT FOUND. 
+Two key notes before we start:
+
+*This was done on windows running docker desktop*
+
+*Worth mentioning is that the version of the database might be outdated or out of sync with what the front-end expects and such there might be version errors or other issues with the database responding with NOT FOUND* 
 
 First start by
 
