@@ -27,7 +27,7 @@ docker run --name ddagen-db -p 5432:5432 \
 ```
 
 After starting the container, this command can be used to import the data into the database (keep in mind this command will remove your existing database and create a new one)
-``docker exec -it ddagen-db pg_restore -C -d ddagen -U ddagen --clean /mnt/<dumpfile.sql>``
+``docker exec -it ddagen-db pg_restore -C -d ddagen -U ddagen --clean --no-owner --role=ddagen /mnt/<dumpfile.sql>``
 
 ## Accessing the database container
 
